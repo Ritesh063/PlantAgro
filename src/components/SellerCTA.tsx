@@ -35,7 +35,7 @@ const SellerCTA = () => {
               <Button
                 size="lg"
                 variant="outline"
-                className="w-full sm:w-auto border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10"
+                className="w-full sm:w-auto border-primary-foreground/30 text-primary-foreground bg-blue-300 hover:bg-primary-foreground/10"
               >
                 Learn More
               </Button>
